@@ -5,11 +5,11 @@ I'm a dedicated PHP and full-stack web developer with real-world experience buil
 ---
 
 ## Skills
-- ✅ PHP, HTML, CSS, JavaScript
-- ✅ MySQL, phpMyAdmin
-- ✅ Git & GitHub
-- ✅ Laravel (basic knowledge)
-- ✅ Responsive Design (Bootstrap)
+- PHP, HTML, CSS, JavaScript
+- MySQL, phpMyAdmin
+- Git & GitHub
+- Laravel (basic knowledge)
+- Responsive Design (Bootstrap)
 
 ---
 
