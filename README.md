@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Youssef
+# Hi, I'm Youssef
 
-I'm a passionate PHP and web developer with hands-on experience in building full-stack web applications.
+I'm a dedicated PHP and full-stack web developer with real-world experience building responsive, user-focused web applications using modern technologies.
 
 ---
 
-## 🔧 Skills
+## Skills
 - ✅ PHP, HTML, CSS, JavaScript
 - ✅ MySQL, phpMyAdmin
 - ✅ Git & GitHub
@@ -13,9 +13,9 @@ I'm a passionate PHP and web developer with hands-on experience in building full
 
 ---
 
-## 🚀 Projects
+## Projects
 
-### 📌 [Smart Building IoT Dashboard](#)
+### [Smart Building IoT Dashboard] (./FinalProject.pkt)
 A dashboard interface to monitor and control IoT devices using PHP and MySQL. Uses sensor simulation and login system.
 
 **Tech Used:** PHP, MySQL, HTML, CSS, JavaScript  
@@ -26,18 +26,23 @@ A dashboard interface to monitor and control IoT devices using PHP and MySQL. Us
 
 ---
 
-### 📌 [Student Exam System](#)
-A Laravel-based exam platform for students and admins.
+### [Customer Relationship Manager System] (./CRM.zip)
 
-**Tech Used:** Laravel, MySQL, Blade, Bootstrap  
-**Features:**
-- Student login & exam participation
-- Admin panel to create exams and questions
-- Result analysis and review after exam
+A professional Laravel-based web application designed to manage customer data, interactions, and performance tracking for businesses.
+
+**Technologies Used:** PHP, MySQL, Javascript, Bootstrap  
+
+**Key Features:**
+- Secure authentication system for users and admins
+- Admin dashboard to manage customers, assign tasks, and track interactions
+- Organized data views with pagination and filtering
+- Responsive and user-friendly UI using Bootstrap
+- Built-in data validation and error handling
+
 
 ---
 
-### 📌 [Perfume E-commerce Site – Khaial Perfumes](#)
+### [Perfume E-commerce Site – Khaial Perfumes] (./Khaial(ZIP).zip)
 An elegant and fully responsive perfume e-shop with cart, contact form, and admin panel.
 
 **Tech Used:** PHP, HTML, CSS, Bootstrap, MySQL  
@@ -49,6 +54,6 @@ An elegant and fully responsive perfume e-shop with cart, contact form, and admi
 ---
 
 ## 📬 Contact Me
-
-- 📧 Email: youssefzaheralddine@email.com
-- 🔗 LinkedIn: [linkedin.com/in/youssefz](https://linkedin.com/in/youssefz)
+- Phone: +961 71879480
+- Email: youssefzaheralddine@email.com
+- LinkedIn: [linkedin.com/in/youssefz](https://linkedin.com/in/youssef-zaheralddine)
